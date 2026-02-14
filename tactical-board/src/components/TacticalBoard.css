@@ -1,0 +1,8 @@
+.tactical-board {
+  width: 65vw;            /* full viewport width */
+  max-width: 100%; /* optional max size */
+  aspect-ratio: 105 / 68; /* soccer field ratio */
+  background-color: #3a7d3a;
+  border: 2px solid #333;
+  position: relative;
+}
